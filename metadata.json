@@ -1,0 +1,7 @@
+{
+  "name": "ITS-Weather-App",
+  "description": "تطبيق طقس متطور باستخدام Open-Meteo API",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
